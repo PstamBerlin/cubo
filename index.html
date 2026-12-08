@@ -330,6 +330,17 @@
     .deck{width:auto; flex:none; overflow:visible;}
     #moveName{font-size:26px; padding:8px 18px 9px;}
   }
+/* G2 corners: soft squircle (Chrome 139+; other browsers keep plain rounding) */
+:root{--g2:1.35}
+.ptabs button,
+.ptpill,
+#stage,
+.facegrid,
+.cell,
+.card,
+.sw,
+.swring,
+.homegrid button{corner-shape:superellipse(var(--g2))}
 </style>
 </head>
 <body>
